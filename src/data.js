@@ -1,0 +1,47 @@
+export const menuItems = [
+  {
+    id: 1,
+    name: "Cold Coffee",
+    description: "Rich, creamy, and perfectly blended iced coffee.",
+    price: 99,
+    image: "https://images.unsplash.com/photo-1461023058943-07cb1ceac002?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    category: "Beverages",
+    isVeg: true,
+  },
+  {
+    id: 2,
+    name: "Chole Kulche",
+    description: "Classic North Indian street food: spicy chole served with fluffy soft kulchas.",
+    price: 120,
+    image: "https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    category: "Street Food",
+    isVeg: true,
+  },
+  {
+    id: 3,
+    name: "Dahi Bhalla",
+    description: "Soft lentil fritters drenched in creamy yogurt and topped with sweet & spicy chutneys.",
+    price: 80,
+    image: "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    category: "Snacks",
+    isVeg: true,
+  },
+  {
+    id: 4,
+    name: "Veggie Supreme Pizza",
+    description: "Loaded with fresh bell peppers, onions, tomatoes, and gooey mozzarella cheese.",
+    price: 249,
+    image: "https://images.unsplash.com/photo-1604382355076-af4b0eb60143?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    category: "Main Course",
+    isVeg: true,
+  },
+  {
+    id: 5,
+    name: "Hakka Noodles",
+    description: "Stir-fried noodles loaded with crunchy vegetables and savory sauces.",
+    price: 150,
+    image: "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    category: "Chinese",
+    isVeg: true,
+  }
+];
